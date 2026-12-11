@@ -1,0 +1,15 @@
+[Desktop Entry]
+Name=Template
+Icon=Icon
+
+Exec=xxx
+StartupNotify=false
+Terminal=false
+
+GenericName=Generic Template
+
+Comment=Description
+
+Type=Application
+Categories=A;B;C;
+Keywords=a;b;c;
