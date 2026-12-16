@@ -14,7 +14,8 @@
     <glob pattern="*.wld"/>
     <glob pattern="*.wldx"/>
   </mime-type>
-  <mime-type type="application/smbx2-luna">
+  <mime-type type="text/smbx2-luna">
+    <sub-class-of type="text/x-lua"/>
     <comment>SMBX2 Luna Lua</comment>
     <glob pattern="luna.lua"/>
   </mime-type>
