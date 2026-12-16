@@ -2,7 +2,7 @@
 Name=simscons
 Comment=icon pack for Simsblocks needs
 Inherits=MoreWaita
-Directories=scalable/mimetypes
+Directories=scalable/mimetypes,128x128/mimetypes
 
 [scalable/mimetypes]
 Size=96
@@ -10,3 +10,8 @@ Context=MimeTypes
 MinSize=16
 MaxSize=512
 Type=Scalable
+
+[scalable/mimetypes]
+Size=128
+Context=MimeTypes
+Type=fixed
