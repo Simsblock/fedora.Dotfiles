@@ -1,0 +1,15 @@
+[Desktop Entry]
+Name=SMBX2
+Icon=/home/simsblock/.wine/drive_c/home/Games/SMBX2/data/worlds/Demo Stages/launcher/icon.png
+
+Exec=wine /home/simsblock/.wine/drive_c/home/Games/SMBX2/SMBX2.exe
+StartupNotify=false
+Terminal=false
+
+GenericName=SMBX 2
+
+Comment=Super Mario Game Engine
+
+Type=Application
+Categories=Game Engine;Game;
+Keywords=mario;

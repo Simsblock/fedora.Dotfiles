@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/smbx2-lvlx">
+    <comment>SMBX2 Level File</comment>
+    <acronym>lvlx</acronym>
+    <expanded-acronym>SMBX2 Level</expanded-acronym>
+    <glob pattern="*.lvl"/>
+    <glob pattern="*.lvlx"/>
+  </mime-type>
+  <mime-type type="application/smbx2-wld">
+    <comment>SMBX2 Worldmap File</comment>
+    <acronym>wld</acronym>
+    <expanded-acronym>SMBX2 World</expanded-acronym>
+    <glob pattern="*.wld"/>
+    <glob pattern="*.wldx"/>
+  </mime-type>
+  <mime-type type="text/smbx2-luna">
+    <sub-class-of type="text/x-lua"/>
+    <comment>SMBX2 Luna Lua</comment>
+    <glob pattern="luna.lua"/>
+  </mime-type>
+</mime-info>

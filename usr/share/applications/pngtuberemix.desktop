@@ -1,0 +1,15 @@
+[Desktop Entry]
+Name=PNGTube Remix
+Icon=/home/simsblock/Applications/PNGTubeRemix/icon.png
+
+Exec=/home/simsblock/Applications/PNGTubeRemix/PNGTube-Remix.sh
+StartupNotify=false
+Terminal=false
+
+GenericName=PNGTube
+
+Comment=PNGTuber
+
+Type=Application
+Categories=Streaming;PNGTuber;PNGTube;VTube;VTuber;
+Keywords=PNGTuber;
