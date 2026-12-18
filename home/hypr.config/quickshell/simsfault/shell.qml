@@ -1,6 +1,14 @@
 import Quickshell
 import Quickshell.Io // for Process
 import QtQuick
-import "./barfiles" as Bar
+import "./modules/bar/" as Bar
 
-Bar.Bar {}
+
+ShellRoot {
+    id: root
+
+    Loader {
+        id: barLoader
+        source: "modules/bar/BarWrapper.qml"
+    }
+}

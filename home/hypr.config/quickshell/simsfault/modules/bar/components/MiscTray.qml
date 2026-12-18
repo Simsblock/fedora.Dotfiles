@@ -2,8 +2,8 @@ import Quickshell
 import Quickshell.Io
 import QtQuick
 import QtQuick.Layouts
-import "../Components" as Components
-import "../Services" as Services
+import "../components" as Components
+import "../services" as Services
 Item {
     id: root
     anchors.fill: parent
@@ -47,8 +47,6 @@ Item {
                 id: notif
                 command: ["notify-send", "Quickshell", Services.Audio.sink.name]
             }
-
         }
     }
-
 }

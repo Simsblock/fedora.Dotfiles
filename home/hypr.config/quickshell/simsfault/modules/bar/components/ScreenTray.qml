@@ -3,16 +3,17 @@ import Quickshell.Io
 import QtQuick
 import QtQuick.Layouts
 import Quickshell.Hyprland
-import "../Components" as Components
 // https://wiki.hypr.land/Configuring/Basics/Dispatchers/
 Item {
     id: root
     anchors.fill: parent
 
     RowLayout {
+        id: layout
+
         Repeater {
             model: Hyprland.workspaces.values
-            Components.BarBlob {
+            BarBlob {
 
                 color: (model.focused) ? "green" : (model.active) ? "pink" : "gray"
                 text: model.id
@@ -25,7 +26,7 @@ Item {
             }
         }
 
-        Components.BarBlob {
+        BarBlob {
             color: "yellow"
             text: "+"
 
